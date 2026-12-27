@@ -1,0 +1,335 @@
+{
+  "version": 1,
+  "values": [
+    {
+      "name": "team size used for the rating",
+      "group": "rating",
+      "value": 11,
+      "unit": "players",
+      "source": "EA web app public code (build 11502), compiled_2.js at 0xC7A3D, UTSquadEntity._calculateRating"
+    },
+    {
+      "name": "club chemistry steps",
+      "group": "chemistry",
+      "value": "2, 4, 7",
+      "unit": "players",
+      "source": "original inject.js at 0xE3CE5, _buildChemistryProfilesPayload"
+    },
+    {
+      "name": "league chemistry steps",
+      "group": "chemistry",
+      "value": "3, 5, 8",
+      "unit": "players",
+      "source": "original inject.js at 0xE3CE5, _buildChemistryProfilesPayload"
+    },
+    {
+      "name": "nation chemistry steps",
+      "group": "chemistry",
+      "value": "2, 5, 8",
+      "unit": "players",
+      "source": "original inject.js at 0xE3CE5, _buildChemistryProfilesPayload"
+    },
+    {
+      "name": "most chemistry per player",
+      "group": "chemistry",
+      "value": 3,
+      "unit": "points",
+      "source": "EA web app public code (build 11502), compiled_2.js at 0xC5B11, UTSquadChemCalculatorUtils.SLOT_MAX_CHEMISTRY"
+    },
+    {
+      "name": "lowest rating option",
+      "group": "solver",
+      "value": 45,
+      "unit": "rating",
+      "source": "original inject.js at 0x6FF6B, _sanitizeSolveOptions"
+    },
+    {
+      "name": "highest rating option",
+      "group": "solver",
+      "value": 99,
+      "unit": "rating",
+      "source": "original inject.js at 0x6FF6B, _sanitizeSolveOptions"
+    },
+    {
+      "name": "team of the week rarity",
+      "group": "solver",
+      "value": 3,
+      "unit": "id",
+      "source": "original inject.js at 0x2AB2D, _SPECIAL_RARITY_EXCLUSIONS"
+    },
+    {
+      "name": "extra cost of a player to buy",
+      "group": "solver",
+      "value": 5000,
+      "unit": "coins",
+      "estimated": true
+    },
+    {
+      "name": "price weight of a player to buy",
+      "group": "solver",
+      "value": 3,
+      "unit": "times the price",
+      "estimated": true
+    },
+    {
+      "name": "cost of a special card",
+      "group": "solver",
+      "value": 1.5,
+      "unit": "times its price",
+      "estimated": true
+    },
+    {
+      "name": "cost of a tradeable card",
+      "group": "solver",
+      "value": 1.25,
+      "unit": "times its price",
+      "estimated": true
+    },
+    {
+      "name": "exclude active squad",
+      "group": "solver",
+      "value": true,
+      "source": "original inject.js at 0xA231D, excludeActiveSquad (settings defaults)"
+    },
+    {
+      "name": "solve using",
+      "group": "solver",
+      "value": "price",
+      "source": "original inject.js at 0xA24EB, _dailyQuickCompleteSolveUsing (settings defaults)"
+    },
+    {
+      "name": "most repeats",
+      "group": "solver",
+      "value": 50,
+      "unit": "solutions",
+      "source": "original inject.js at 0xDC29D, addSBCChallengesViewControls"
+    },
+    {
+      "name": "hourly submission limit shown",
+      "group": "limits",
+      "value": 90,
+      "unit": "submissions",
+      "source": "original inject.js at 0x11CF85, updateSBCHubSessionTracker"
+    },
+    {
+      "name": "daily submission limit shown",
+      "group": "limits",
+      "value": 300,
+      "unit": "submissions",
+      "source": "original inject.js at 0x11CF85, updateSBCHubSessionTracker"
+    },
+    {
+      "name": "codes that stop everything",
+      "group": "limits",
+      "value": "426, 429, 512, 521",
+      "source": "original inject.js at 0x76201, _isSBCSoftbanResponse; 521 from _MARKET_LIMIT_CODES at 0x8CDCE"
+    },
+    {
+      "name": "tries to load one SBC",
+      "group": "limits",
+      "value": 3,
+      "unit": "tries",
+      "source": "original inject.js at 0x11F6B7, _requestChallengesForSet"
+    },
+    {
+      "name": "gap before asking for a set's challenges",
+      "group": "limits",
+      "value": 1000,
+      "unit": "ms",
+      "source": "original inject.js at 0x11F6B7, _requestChallengesForSet"
+    },
+    {
+      "name": "first extra wait before asking for them again",
+      "group": "limits",
+      "value": 700,
+      "unit": "ms",
+      "source": "original inject.js at 0x11F6B7, _requestChallengesForSet"
+    },
+    {
+      "name": "first extra wait before opening a challenge again",
+      "group": "limits",
+      "value": 800,
+      "unit": "ms",
+      "source": "original inject.js at 0x1205A0, _loadChallengeEntity"
+    },
+    {
+      "name": "refused SBCs before Solve Dailies stops",
+      "group": "limits",
+      "value": 2,
+      "unit": "SBCs",
+      "estimated": true
+    },
+    {
+      "name": "gap between challenge requests",
+      "group": "limits",
+      "value": 900,
+      "unit": "ms",
+      "source": "original inject.js at 0x11FB68, _sbcCooldownWait"
+    },
+    {
+      "name": "save attempts",
+      "group": "limits",
+      "value": 3,
+      "unit": "tries",
+      "source": "original inject.js at 0x75843, _saveChallengeWithRetry"
+    },
+    {
+      "name": "wait between save attempts",
+      "group": "limits",
+      "value": 1500,
+      "unit": "ms",
+      "source": "original inject.js at 0x75843, _saveChallengeWithRetry"
+    },
+    {
+      "name": "wait for a submit answer",
+      "group": "limits",
+      "value": 45000,
+      "unit": "ms",
+      "source": "original inject.js at 0x76437, _submitChallengeWithRetry"
+    },
+    {
+      "name": "pause before the next challenge of a set",
+      "group": "limits",
+      "value": 1200,
+      "unit": "ms",
+      "source": "original inject.js at 0x77ED1, applySBCSetSolutions"
+    },
+    {
+      "name": "pause before doing the same challenge again",
+      "group": "limits",
+      "value": 3500,
+      "unit": "ms",
+      "source": "original inject.js at 0x125874"
+    },
+    {
+      "name": "pause before the next daily",
+      "group": "limits",
+      "value": 2000,
+      "unit": "ms",
+      "source": "original inject.js at 0x2921B1, MultiSolvePreview.onApplyClicked"
+    },
+    {
+      "name": "longest wait for fresh chemistry rules",
+      "group": "limits",
+      "value": 12000,
+      "unit": "ms",
+      "source": "original inject.js at 0x10AA85, setupSBCSubmitChallengeHook"
+    },
+    {
+      "name": "wait when moving items",
+      "group": "limits",
+      "value": 20000,
+      "unit": "ms",
+      "source": "original inject.js at 0x1425FA, _eaWriteResponseTimeoutMs"
+    },
+    {
+      "name": "extra wait per moved item",
+      "group": "limits",
+      "value": 250,
+      "unit": "ms",
+      "source": "original inject.js at 0x142630, _eaWritePerItemMs"
+    },
+    {
+      "name": "longest wait when moving items",
+      "group": "limits",
+      "value": 60000,
+      "unit": "ms",
+      "source": "original inject.js at 0x142646, _eaWriteMaxTimeoutMs"
+    },
+    {
+      "name": "club players per request",
+      "group": "club",
+      "value": 200,
+      "unit": "players",
+      "source": "original inject.js at 0xF2EF9, fillItemRepository"
+    },
+    {
+      "name": "concept players per request",
+      "group": "prices",
+      "value": 91,
+      "unit": "players",
+      "source": "original inject.js at 0x146FFA, _GALLERY_PAGE_SIZE"
+    },
+    {
+      "name": "most concept requests per challenge",
+      "group": "prices",
+      "value": 30,
+      "unit": "requests",
+      "estimated": true
+    },
+    {
+      "name": "price searches per player",
+      "group": "prices",
+      "value": 3,
+      "unit": "searches",
+      "source": "original inject.js at 0x8A88C, searchLowestPriceVia3Searches"
+    },
+    {
+      "name": "offers per price search",
+      "group": "prices",
+      "value": 21,
+      "unit": "offers",
+      "source": "original inject.js at 0x8A1AF, _runTransferSearchWithCriteria"
+    },
+    {
+      "name": "longest wait for a price search",
+      "group": "prices",
+      "value": 15000,
+      "unit": "ms",
+      "source": "original inject.js at 0x142618, _eaSearchTimeoutMs"
+    },
+    {
+      "name": "gap between price searches",
+      "group": "prices",
+      "value": 1000,
+      "unit": "ms",
+      "estimated": true
+    },
+    {
+      "name": "price searches made by itself",
+      "group": "prices",
+      "value": 200,
+      "unit": "an hour at most",
+      "estimated": true
+    },
+    {
+      "name": "cards per points submission",
+      "group": "streamlined",
+      "value": 30,
+      "unit": "cards",
+      "source": "original inject.js at 0xC286A, _streamlinedSubmitLimit"
+    },
+    {
+      "name": "pause between points submissions",
+      "group": "streamlined",
+      "value": 1250,
+      "unit": "ms",
+      "source": "original inject.js at 0xC3D44, _submitStreamlinedItems"
+    },
+    {
+      "name": "cards per page when EA is asked which count",
+      "group": "streamlined",
+      "value": 91,
+      "unit": "cards",
+      "source": "original inject.js at 0xC29B5, _fetchStreamlinedPool"
+    },
+    {
+      "name": "go back",
+      "group": "controls",
+      "value": "Escape",
+      "source": "original inject.js at 0x1A6B73, shortcutRegistry"
+    },
+    {
+      "name": "confirm in a window",
+      "group": "controls",
+      "value": "Space",
+      "source": "original inject.js at 0x1A6B73, shortcutRegistry"
+    },
+    {
+      "name": "open the helper",
+      "group": "controls",
+      "value": "Alt+Q",
+      "source": "original inject.js at 0x928E6, quickAccessTab (there it opens Quick Access)"
+    }
+  ]
+}

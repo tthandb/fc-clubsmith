@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "FC Clubsmith",
+  "version": "1.8.1",
+  "description": "Solves Squad Building Challenges from your own club, protects locked players and shows club insights. Runs entirely on your computer.",
+  "minimum_chrome_version": "111",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.ea.com/ea-sports-fc/ultimate-team/web-app*",
+        "https://ea.com/ea-sports-fc/ultimate-team/web-app*",
+        "https://www.ea.com/*/ea-sports-fc/ultimate-team/web-app*",
+        "https://ea.com/*/ea-sports-fc/ultimate-team/web-app*"
+      ],
+      "css": ["src/helper.css"],
+      "js": ["src/log.js", "src/solver.js", "src/store.js", "src/ea.js", "src/ui.js", "src/origins.js", "src/prices.js", "src/layout.js", "src/points.js", "src/streamlined.js", "src/main.js"],
+      "run_at": "document_end",
+      "world": "MAIN"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
