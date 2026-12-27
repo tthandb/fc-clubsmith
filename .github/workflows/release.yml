@@ -1,0 +1,21 @@
+# Pushing a tag such as v1.8.1 packs the extension and publishes it as a release.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Check and pack
+        run: |
+          python3 main.py
+          test -f "dist/fc-clubsmith-${GITHUB_REF_NAME#v}.zip" || { echo "The tag and the version in manifest.json differ."; exit 1; }
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/*.zip --verify-tag --title "FC Clubsmith ${GITHUB_REF_NAME#v}" --notes-file .github/release-notes.md

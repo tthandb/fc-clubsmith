@@ -196,6 +196,12 @@ When someone reports a problem, ask for the log: FC Clubsmith, "Problem Log", "S
 - New settings get a default in `SETTINGS` in `store.js`; a saved value of another type is ignored.
 - Update this file when behaviour, numbers or files change.
 
+## Releasing
+
+1. Raise the version (see Conventions), update `.github/release-notes.md` if needed, and commit.
+2. Tag that commit with the same version and push the tag: `git tag v1.8.1`, then `git push origin v1.8.1`.
+3. GitHub runs `.github/workflows/release.yml`: it packs the extension and publishes the release with the zip. It stops if tag and version differ.
+
 ## Other files
 
 - `mechanics.json`: the numbers above in a form Craft Anything reads. Change it together with the code.
