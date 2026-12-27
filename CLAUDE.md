@@ -205,5 +205,7 @@ When someone reports a problem, ask for the log: FC Clubsmith, "Problem Log", "S
 ## Other files
 
 - `mechanics.json`: the numbers above in a form Craft Anything reads. Change it together with the code.
+- `README.md`: for people who use the extension. Keep it short.
+- `LICENSE`: MIT. Only add code that may be shared under it.
 - `CREDITS.md`: what was adapted from where.
 - `main.py`: packing and the quick test.
